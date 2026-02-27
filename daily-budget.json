@@ -1,0 +1,12 @@
+{
+  "BudgetName": "Daily-EC2-1USD",
+  "BudgetLimit": {
+    "Amount": "1",
+    "Unit": "USD"
+  },
+  "TimeUnit": "DAILY",
+  "BudgetType": "COST",
+  "CostFilters": {
+    "Service": ["Amazon Elastic Compute Cloud - Compute"]
+  }
+}

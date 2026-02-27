@@ -1,0 +1,12 @@
+{
+  "BudgetName": "Monthly-EC2-7USD",
+  "BudgetLimit": {
+    "Amount": "7",
+    "Unit": "USD"
+  },
+  "TimeUnit": "MONTHLY",
+  "BudgetType": "COST",
+  "CostFilters": {
+    "Service": ["Amazon Elastic Compute Cloud - Compute"]
+  }
+}
